@@ -60,13 +60,13 @@ This project has no domain code to unit test — `action.yml`'s extraction logic
 
 **Body** (optional): explain **why**, not what — the diff already shows what changed.
 
-**Footer** (optional): `BREAKING CHANGE: <description>`, or `Closes #123` / `Fixes #456` to link issues.
+**Footer** (optional): `BREAKING CHANGE: <description>`, or `Closes <https://github.com/owner/repo/issues/123>` to link issues.
 
 ## Pull request process
 
 1. Fork the repository and create a branch: `feat/xxx`, `fix/xxx`, `docs/xxx`.
 2. Add or update a fixture before changing `action.yml`; keep one concern per commit.
-3. Run `pre-commit run --all-files` and, if you have Docker, `act -j fixture`; ensure both pass.
+3. Run `pre-commit run --all-files` and, if you have Docker, `act -j fixture`; make sure both pass.
 4. Open a pull request using the repository's PR template — CI (`ci.yml`'s fixture matrix) runs automatically.
 
 ## Code style
